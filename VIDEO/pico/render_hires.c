@@ -21,33 +21,34 @@ static inline uint dhires_line_to_mem_offset(uint line) {
     return line * 140;
 }
 static inline  uint32_t getBits(uint8_t bits,uint8_t mask) {
-  if((bits & mask)==0)   return (uint32_t)(ntsc_palette[0]<<16 | ntsc_palette[0]);
-  return (uint32_t)(ntsc_palette[15]<<16 | ntsc_palette[15]);
+  if((bits & mask)==0)   return (uint32_t)(frame_palette[0]<<16 | frame_palette[0]);
+  return (uint32_t)(frame_palette[15]<<16 | frame_palette[15]);
 }
 
 static inline  uint32_t getQuadBits(uint8_t bits,uint8_t mask,uint8_t mask2) {
-  if(((bits & mask2)==0) && ((bits & mask)==0))  return (uint32_t)(ntsc_palette[0]<<16 | ntsc_palette[0]);
-  if(((bits & mask2)==0) && ((bits & mask)!=0)) return (uint32_t)(ntsc_palette[0]<<16 | ntsc_palette[15]);
-  if(((bits & mask2)!=0) && ((bits & mask)==0))  return (uint32_t)(ntsc_palette[15]<<16 | ntsc_palette[0]);
-  return (uint32_t)(ntsc_palette[15]<<16 | ntsc_palette[15]);
+  if(((bits & mask2)==0) && ((bits & mask)==0))  return (uint32_t)(frame_palette[0]<<16 | frame_palette[0]);
+  if(((bits & mask2)==0) && ((bits & mask)!=0)) return (uint32_t)(frame_palette[0]<<16 | frame_palette[15]);
+  if(((bits & mask2)!=0) && ((bits & mask)==0))  return (uint32_t)(frame_palette[15]<<16 | frame_palette[0]);
+  return (uint32_t)(frame_palette[15]<<16 | frame_palette[15]);
 }
 
-void render_hires(bool mixed) {
+void render_hires() {
     vga_prepare_frame();
+    render_latch_frame();
     // Skip 48 lines to center vertically
     vga_skip_lines(48);
 
     void (*render_hgr_line)(uint) = render_hires_line;
 
-    if(soft_dhires) {
+    if(frame_dhires) {
         render_hgr_line = render_dhires_line;
     }
 
-    if(soft_qhires) {
+    if(frame_qhires) {
         render_hgr_line = render_qhires_line;
     }
 
-    if(soft_mhires) {
+    if(frame_mhires) {
         render_hgr_line = render_mhires_line;
     }
 
@@ -55,7 +56,7 @@ void render_hires(bool mixed) {
         render_hgr_line(line);
     }
 
-    if(mixed) {
+    if(frame_mixed) {
         for(uint line = 20; line < 24; line++) {
             render_text_line(line);
         }
@@ -71,7 +72,7 @@ static void render_hires_line(uint line) {
     uint sl_pos = 0;
 
 
-    const uint8_t *page = soft_page2 ? hires_mainmem_page2 : hires_mainmem_page1;
+    const uint8_t *page = frame_page2 ? hires_mainmem_page2 : hires_mainmem_page1;
     const uint8_t *line_main = page + hires_line_to_mem_offset(line);
     struct vga_scanline *sl = vga_prepare_scanline();
 
@@ -87,13 +88,13 @@ static void render_hires_line(uint line) {
         dot1 = line_main[i];
 
         // Convert each 4-bit sequence into the hires colored pixel
-        uint32_t pixeldata = ntsc_palette[dot1 & 0xf];
-        pixeldata |= ntsc_palette[dot1 & 0xf] << 16;
+        uint32_t pixeldata = frame_palette[dot1 & 0xf];
+        pixeldata |= frame_palette[dot1 & 0xf] << 16;
         sl->data[sl_pos++] = pixeldata;
         sl->data[sl_pos++] = pixeldata;
         dot1 = dot1 >> 4;
-        pixeldata = ntsc_palette[dot1 & 0xf];
-        pixeldata |= ntsc_palette[dot1 & 0xf] << 16;
+        pixeldata = frame_palette[dot1 & 0xf];
+        pixeldata |= frame_palette[dot1 & 0xf] << 16;
         sl->data[sl_pos++] = pixeldata;
         sl->data[sl_pos++] = pixeldata;
     }
@@ -112,7 +113,7 @@ static void render_hires_line(uint line) {
 static void render_qhires_line(uint line) {
     uint sl_pos = 0;
 
-    const uint8_t *page = soft_page2 ? hires_mainmem_page2 : hires_mainmem_page1;
+    const uint8_t *page = frame_page2 ? hires_mainmem_page2 : hires_mainmem_page1;
     const uint8_t *line_main = page + hires_line_to_mem_offset(line);
     struct vga_scanline *sl = vga_prepare_scanline();
 
@@ -150,7 +151,7 @@ static void render_qhires_line(uint line) {
 static void render_mhires_line(uint line) {
     uint sl_pos = 0;
 
-    const uint8_t *page = soft_page2 ? hires_mainmem_page2 : hires_mainmem_page1;
+    const uint8_t *page = frame_page2 ? hires_mainmem_page2 : hires_mainmem_page1;
     const uint8_t *line_main = page + qhires_line_to_mem_offset(line);
     struct vga_scanline *sl = vga_prepare_scanline();
 
@@ -203,21 +204,21 @@ static void render_dhires_line(uint line) {
     for(uint i = 0; i < 140;) {
         dot1 = line_main[i++];
         // Convert each 4-bit sequence into the hires colored pixel
-        uint32_t pixeldata = ntsc_palette[dot1 & 0xf];
-        pixeldata |= ntsc_palette[dot1 & 0xf] << 16;
+        uint32_t pixeldata = frame_palette[dot1 & 0xf];
+        pixeldata |= frame_palette[dot1 & 0xf] << 16;
         sl->data[sl_pos++] = pixeldata;
         dot1 = dot1 >> 4;
-        pixeldata = ntsc_palette[dot1 & 0xf];
-        pixeldata |= ntsc_palette[dot1 & 0xf] << 16;
+        pixeldata = frame_palette[dot1 & 0xf];
+        pixeldata |= frame_palette[dot1 & 0xf] << 16;
         sl->data[sl_pos++] = pixeldata;
         dot1 = line_main[i++];
         // Convert each 4-bit sequence into the hires colored pixel
-        pixeldata = ntsc_palette[dot1 & 0xf];
-        pixeldata |= ntsc_palette[dot1 & 0xf] << 16;
+        pixeldata = frame_palette[dot1 & 0xf];
+        pixeldata |= frame_palette[dot1 & 0xf] << 16;
         sl->data[sl_pos++] = pixeldata;
         dot1 = dot1 >> 4;
-        pixeldata = ntsc_palette[dot1 & 0xf];
-        pixeldata |= ntsc_palette[dot1 & 0xf] << 16;
+        pixeldata = frame_palette[dot1 & 0xf];
+        pixeldata |= frame_palette[dot1 & 0xf] << 16;
         sl->data[sl_pos++] = pixeldata;
 
     }

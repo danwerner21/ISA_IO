@@ -34,6 +34,7 @@ static uint8_t stateMachine = 0;
 // 17 OUT STRING TO CONNECTION, waiting for char
 // 18 IN BYTE FROM CONNECTION, waiting for char
 // 19 NUMBER OF BYTES IN QUEUE FOR  CONNECTION, waiting for char
+// 20 SET MOUSE AREA, waiting for 4 bytes
 
 void processOpcode(uint8_t b);
 void attachInterruptTask(void *pvParameters);
@@ -161,6 +162,15 @@ void loop()
         case 19: // 19 NUMBER OF BYTES IN QUEUE FOR  CONNECTION, waiting for char
             espWifi.queuedBytesFromConnection(popByte());
             stateMachine = 0;
+            break;
+        case 20: // 20 SET MOUSE AREA, waiting for 4 bytes
+            if (bufferLength() > 3)
+            {
+                int width = popWord();
+                int height = popWord();
+                espMouse.setArea(width, height);
+                stateMachine = 0;
+            }
             break;
         }
     }
@@ -290,6 +300,9 @@ void processOpcode(uint8_t b)
     case 30: // Get MAC Address
         espWifi.getMacAddress();
         stateMachine = 0;
+        break;
+    case 31: // Set Mouse Area
+        stateMachine = 20;
         break;
 
     case 255: // HARDWARE DISCOVERY

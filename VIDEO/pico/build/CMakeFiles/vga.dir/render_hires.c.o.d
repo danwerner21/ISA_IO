@@ -2,6 +2,7 @@ CMakeFiles/vga.dir/render_hires.c.o: \
  /mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/render_hires.c \
  /mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/render.h \
  /usr/lib/gcc/arm-none-eabi/10.3.1/include/stdbool.h \
+ /usr/lib/gcc/arm-none-eabi/10.3.1/include/stdint.h \
  /home/dwerner/pico-sdk/src/common/pico_stdlib_headers/include/pico/stdlib.h \
  /home/dwerner/pico-sdk/src/common/pico_base_headers/include/pico.h \
  /home/dwerner/pico-sdk/src/common/pico_base_headers/include/pico/types.h \
@@ -10,7 +11,6 @@ CMakeFiles/vga.dir/render_hires.c.o: \
  /usr/include/newlib/newlib.h /usr/include/newlib/_newlib_version.h \
  /usr/include/newlib/sys/config.h /usr/include/newlib/machine/ieeefp.h \
  /usr/include/newlib/sys/features.h \
- /usr/lib/gcc/arm-none-eabi/10.3.1/include/stdint.h \
  /usr/lib/gcc/arm-none-eabi/10.3.1/include/stddef.h \
  /mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/generated/pico_base/pico/version.h \
  /home/dwerner/pico-sdk/src/common/pico_base_headers/include/pico/config.h \

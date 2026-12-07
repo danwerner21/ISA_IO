@@ -9,6 +9,7 @@
 
 
 static unsigned int char_write_offset;
+static uint8_t scroll_x_low;
 
 
 // Handle a write to one of the registers on this device's slot
@@ -116,6 +117,66 @@ void device_write(uint_fast8_t reg, uint_fast8_t data) {
             soft_mhires = true;
         if(data & 0x02)
             soft_mhires = false;
+        break;
+
+    // Multicolor
+    case 0x0E:
+        if(data & 0x01)
+            soft_multic = true;
+        if(data & 0x02)
+            soft_multic = false;
+        break;
+
+    // ---- Extended registers ($10-$FF) ----
+
+    // Palette select: custom palette table at $0100, or the built-in palette
+    case 0x10:
+        if(data & 0x01)
+            soft_custom_palette = true;
+        if(data & 0x02)
+            soft_custom_palette = false;
+        break;
+
+    // Multicolor scroll X, low byte. Held until the high byte is written.
+    case 0x11:
+        scroll_x_low = data;
+        break;
+
+    // Multicolor scroll X, high byte. Applies the new X position (0-319).
+    case 0x12:
+        soft_scroll_x = (((uint16_t)data << 8) | scroll_x_low) % 320;
+        break;
+
+    // Multicolor scroll Y (0-191, or 0-159 in mixed mode)
+    case 0x13:
+        soft_scroll_y = data;
+        break;
+
+    // Multicolor scroll mask: bit 0 hides the left tile column, bit 1 hides the top tile row,
+    // bits 7-4 are the palette entry shown in the hidden area
+    case 0x14:
+        soft_scroll_mask = data;
+        break;
+
+    // Sprite pattern base: patterns start at this value x $100
+    case 0x15:
+        soft_sprite_base = data;
+        break;
+
+    // Sprites on/off
+    case 0x16:
+        if(data & 0x01)
+            soft_sprites = true;
+        if(data & 0x02)
+            soft_sprites = false;
+        break;
+
+    // Sprite table hold: while on, the card keeps using its last copy of the sprite table
+    case 0x17:
+        if(data & 0x01)
+            soft_sprite_hold = true;
+        if(data & 0x02)
+            soft_sprite_hold = false;
         break;
 
     default:;

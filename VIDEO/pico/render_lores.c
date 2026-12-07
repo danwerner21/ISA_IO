@@ -9,7 +9,7 @@
 static void render_dlores_line(uint line);
 
 static inline uint lores_line_to_mem_offset(uint line) {
-    return line * (soft_dlores ? 80 : 40);
+    return line * (frame_dlores ? 80 : 40);
 }
 
 
@@ -19,7 +19,7 @@ static void render_lores_line(uint line) {
     struct vga_scanline *sl2 = vga_prepare_scanline();
     uint sl_pos = 0;
 
-    const uint8_t *page = soft_page2 ? text_mainmem_page1 : text_mainmem_page2;
+    const uint8_t *page = frame_page2 ? text_mainmem_page1 : text_mainmem_page2;
     const uint8_t *line_buf = page + lores_line_to_mem_offset(line);
 
     // Pad 40 pixels on the left to center horizontally
@@ -35,8 +35,8 @@ static void render_lores_line(uint line) {
 
 
         for(int i = 0; i < 40; i++) {
-            uint32_t color1 = ntsc_palette[line_buf[i] & 0xf];
-            uint32_t color2 = ntsc_palette[(line_buf[i] >> 4) & 0xf];
+            uint32_t color1 = frame_palette[line_buf[i] & 0xf];
+            uint32_t color2 = frame_palette[(line_buf[i] >> 4) & 0xf];
 
             // Each lores pixel is 7 hires pixels, or 14 VGA pixels wide
             sl1->data[sl_pos] = (color1 | THEN_EXTEND_6) | ((color1 | THEN_EXTEND_6) << 16);
@@ -70,7 +70,7 @@ static void render_dlores_line(uint line) {
     struct vga_scanline *sl2 = vga_prepare_scanline();
     uint sl_pos = 0;
 
-    const uint8_t *page_main = soft_page2 ? text_mainmem_page1 : text_mainmem_page2;
+    const uint8_t *page_main = frame_page2 ? text_mainmem_page1 : text_mainmem_page2;
     const uint line_offset = lores_line_to_mem_offset(line);
     const uint8_t *line_main = page_main + line_offset;
 
@@ -87,10 +87,10 @@ static void render_dlores_line(uint line) {
 
 
         for(int i = 0; i < 80; i+=2) {
-            uint32_t color_aux1 = ntsc_palette[line_main[i] & 0xf];
-            uint32_t color_aux2 = ntsc_palette[(line_main[i] >> 4) & 0xf];
-            uint32_t color_main1 = ntsc_palette[line_main[i+1] & 0xf];
-            uint32_t color_main2 = ntsc_palette[(line_main[i+1] >> 4) & 0xf];
+            uint32_t color_aux1 = frame_palette[line_main[i] & 0xf];
+            uint32_t color_aux2 = frame_palette[(line_main[i] >> 4) & 0xf];
+            uint32_t color_main1 = frame_palette[line_main[i+1] & 0xf];
+            uint32_t color_main2 = frame_palette[(line_main[i+1] >> 4) & 0xf];
 
             // Each double-lores pixel is 3.5 hires pixels, or 7 VGA pixels wide
             sl1->data[sl_pos] = (color_aux1 | THEN_EXTEND_6) | ((color_main1 | THEN_EXTEND_6) << 16);
@@ -121,39 +121,21 @@ static void render_dlores_line(uint line) {
 
 void render_lores() {
     vga_prepare_frame();
+    render_latch_frame();
     // Skip 48 lines to center vertically
     vga_skip_lines(48);
 
-    if(soft_dlores) {
-        for(uint line = 0; line < 24; line++) {
+    // With mixed mode on, the last 4 rows are shown as text
+    const uint lores_lines = frame_mixed ? 20 : 24;
+
+    for(uint line = 0; line < lores_lines; line++) {
+        if(frame_dlores)
             render_dlores_line(line);
-        }
-    } else
-    {
-        for(uint line = 0; line < 24; line++) {
+        else
             render_lores_line(line);
-        }
-    }
-}
-
-
-void render_mixed_lores() {
-    vga_prepare_frame();
-    // Skip 48 lines to center vertically
-    vga_skip_lines(48);
-
-     if(soft_dlores) {
-        for(uint line = 0; line < 20; line++) {
-            render_dlores_line(line);
-        }
-    } else
-    {
-        for(uint line = 0; line < 20; line++) {
-            render_lores_line(line);
-        }
     }
 
-    for(uint line = 20; line < 24; line++) {
+    for(uint line = lores_lines; line < 24; line++) {
         render_text_line(line);
     }
 }

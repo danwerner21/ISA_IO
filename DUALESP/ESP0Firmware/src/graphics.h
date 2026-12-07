@@ -55,7 +55,11 @@ private:
     uint8_t *currentPointer;
     fabgl::Sprite m_sprite[NumberOfSprites];
     fabgl::Bitmap m_spriteBitmap[NumberOfSprites];
+    uint8_t *m_spriteData[NumberOfSprites]; // each sprite's own copy of its pixels
+    int m_spriteCount;                      // sprites handed to the display: highest defined index + 1
     Preferences preferences;
+
+    void refreshSpritesNow();
 
 
 

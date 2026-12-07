@@ -83,13 +83,18 @@ void abus_init() {
 // Shadow parts of the Apple's memory by observing the bus write cycles
 static void shadow_memory(bool is_write, uint_fast16_t address, uint32_t value) {
 
-    if((address>=0x1000) && (address<0xA000))
+    if(!is_write)
+        return;
+
+    // Video memory: offsets $0000-$9FFF. This includes the extended area at $0010-$0FFF, which
+    // holds tables such as the palette. Offsets $8000 and up come from writes outside the window.
+    if(address < 0xA000)
     {
-        if(is_write)
-            main_memory[address] = value & 0xff;
+        main_memory[address] = value & 0xff;
     }
 
-    if(address<=0x0D)
+    // Registers $00-$0F and extended registers $10-$FF
+    if(address < 0x0100)
     {
         device_write(address, value & 0xff);
     }

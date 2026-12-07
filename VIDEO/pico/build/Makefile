@@ -1711,6 +1711,30 @@ render_lores.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/vga.dir/build.make CMakeFiles/vga.dir/render_lores.c.s
 .PHONY : render_lores.c.s
 
+render_multic.o: render_multic.c.o
+.PHONY : render_multic.o
+
+# target to build an object file
+render_multic.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/vga.dir/build.make CMakeFiles/vga.dir/render_multic.c.o
+.PHONY : render_multic.c.o
+
+render_multic.i: render_multic.c.i
+.PHONY : render_multic.i
+
+# target to preprocess a source file
+render_multic.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/vga.dir/build.make CMakeFiles/vga.dir/render_multic.c.i
+.PHONY : render_multic.c.i
+
+render_multic.s: render_multic.c.s
+.PHONY : render_multic.s
+
+# target to generate assembly for a file
+render_multic.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/vga.dir/build.make CMakeFiles/vga.dir/render_multic.c.s
+.PHONY : render_multic.c.s
+
 render_text.o: render_text.c.o
 .PHONY : render_text.o
 
@@ -2010,6 +2034,9 @@ help:
 	@echo "... render_lores.o"
 	@echo "... render_lores.i"
 	@echo "... render_lores.s"
+	@echo "... render_multic.o"
+	@echo "... render_multic.i"
+	@echo "... render_multic.s"
 	@echo "... render_text.o"
 	@echo "... render_text.i"
 	@echo "... render_text.s"

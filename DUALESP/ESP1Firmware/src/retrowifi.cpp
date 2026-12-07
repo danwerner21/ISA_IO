@@ -14,7 +14,10 @@ void retroWifi::initialize()
     String hostname = preferences.getString("hostname", "nhyodyne");
     strncpy(m_ssid, ssid.c_str(), 64);
     strncpy(m_password, password.c_str(), 64);
-    strncpy(m_hostname, ssid.c_str(), 64);
+    strncpy(m_hostname, hostname.c_str(), 64);
+    m_ssid[63] = 0;
+    m_password[63] = 0;
+    m_hostname[63] = 0;
     buffer = new uint8_t[256];
     currentPointer = buffer;
     staticIP = getStoredIP("static");
@@ -30,6 +33,7 @@ bool retroWifi::setSSID(uint8_t b)
     if (b == 0)
     {
         strncpy(m_ssid,(char *)&buffer[0], 64);
+        m_ssid[63] = 0;
         preferences.putString("ssid", m_ssid);
         return true;
     }
@@ -42,6 +46,7 @@ bool retroWifi::setPassword(uint8_t b)
     if (b == 0)
     {
         strncpy(m_password,(char *)&buffer[0], 64);
+        m_password[63] = 0;
         preferences.putString("password", m_password);
         return true;
     }
@@ -230,6 +235,7 @@ bool retroWifi::setHostname(uint8_t b)
     if (b == 0)
     {
         strncpy(m_hostname,(char *)&buffer[0], 64);
+        m_hostname[63] = 0;
         preferences.putString("hostname", m_hostname);
         return true;
     }

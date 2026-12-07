@@ -13,6 +13,9 @@ void retroGraphics::initialize(fabgl::Terminal *Terminal)
     loadFont(28);
     buffer = new uint8_t[32768];
     currentPointer = buffer;
+    for (int x = 0; x < NumberOfSprites; x++)
+        m_spriteData[x] = NULL;
+    m_spriteCount = 0;
 }
 
 void retroGraphics::setGraphicsMode(uint8_t b)
@@ -579,14 +582,51 @@ bool retroGraphics::setMouseCursorPosition(uint8_t b)
     }
     return false;
 }
+// Redraw the sprites and wait until it's done. Once a sprite has been redrawn
+// while hidden, its saved background is restored and it no longer appears on
+// screen, so its frames can be changed safely.
+void retroGraphics::refreshSpritesNow()
+{
+    m_Display->refreshSprites();
+    m_Display->processPrimitives();
+    m_Display->primitivesExecutionWait();
+}
+
+// Bytes of pixel data a sprite bitmap needs, or 0 if the size or format can't be used.
+static size_t spriteDataSize(int width, int height, PixelFormat format)
+{
+    if (width <= 0 || height <= 0)
+        return 0;
+    switch (format)
+    {
+    case PixelFormat::Mask:
+        return (size_t)((width + 7) / 8) * height;
+    case PixelFormat::RGBA2222:
+        return (size_t)width * height;
+    case PixelFormat::RGBA8888:
+        return (size_t)width * height * 4;
+    default:
+        return 0;
+    }
+}
+
 void retroGraphics::removeSprites()
 {
+    // take every sprite off the screen before the display forgets about them
+    for (int x = 0; x < m_spriteCount; x++)
+        m_sprite[x].visible = false;
+    refreshSpritesNow();
+    m_Display->removeSprites();
 
     for (int x = 0; x < NumberOfSprites; x++)
     {
-        m_sprite->clearBitmaps();
+        m_sprite[x].clearBitmaps();
+        free(m_spriteData[x]);
+        m_spriteData[x] = NULL;
+        m_sprite[x].moveTo(0, 0);
+        m_sprite[x].visible = true;
     }
-    m_Display->removeSprites();
+    m_spriteCount = 0;
 }
 bool retroGraphics::setSpriteMap(uint8_t b)
 {
@@ -598,13 +638,40 @@ bool retroGraphics::setSpriteMap(uint8_t b)
 
         if ((currentPointer - buffer) == (sizeof(spriteBitmapParameter) + p->length))
         {
-            if (p->index < NumberOfSprites)
+            int i = p->index;
+            size_t size = spriteDataSize(p->width, p->height, p->format);
+
+            // ignore a bad sprite number, size or format, or too little data
+            if (i >= NumberOfSprites || size == 0 || size > p->length)
+                return true;
+
+            // keep a private copy: the command buffer is reused by the next command
+            uint8_t *data = (uint8_t *)malloc(size);
+            if (data == NULL)
+                return true;
+            memcpy(data, &buffer[sizeof(spriteBitmapParameter)], size);
+
+            // take the sprite off the screen while its image is swapped
+            bool wasVisible = m_sprite[i].visible;
+            if (i < m_spriteCount)
             {
-                m_spriteBitmap[p->index] = Bitmap(p->width, p->height, &buffer[sizeof(spriteBitmapParameter)], p->format);
-                m_sprite[p->index].addBitmap(&m_spriteBitmap[p->index]);
-                m_Terminal->canvas()->waitCompletion(false);
-                m_Display->setSprites(m_sprite, 1);
+                m_sprite[i].visible = false;
+                refreshSpritesNow();
             }
+
+            // replace the image rather than adding another frame
+            m_sprite[i].clearBitmaps();
+            free(m_spriteData[i]);
+            m_spriteData[i] = data;
+            m_spriteBitmap[i] = Bitmap(p->width, p->height, data, p->format);
+            m_sprite[i].addBitmap(&m_spriteBitmap[i]);
+            m_sprite[i].visible = wasVisible;
+
+            // the display shows sprites 0 to m_spriteCount-1
+            if (i >= m_spriteCount)
+                m_spriteCount = i + 1;
+            m_Display->setSprites(m_sprite, m_spriteCount);
+            m_Display->refreshSprites();
             return true;
         }
     }
@@ -620,7 +687,8 @@ bool retroGraphics::setSpriteLocation(uint8_t b)
         if (p->index < NumberOfSprites)
         {
             m_sprite[p->index].moveTo(p->X, p->Y);
-            m_Terminal->canvas()->waitCompletion(false);
+            if (p->index < m_spriteCount)
+                m_Display->refreshSprites();
         }
         return true;
     }
@@ -643,6 +711,8 @@ bool retroGraphics::setSpriteVisibility(uint8_t b)
             {
                 m_sprite[p->index].visible = true;
             }
+            if (p->index < m_spriteCount)
+                m_Display->refreshSprites();
         }
         return true;
     }

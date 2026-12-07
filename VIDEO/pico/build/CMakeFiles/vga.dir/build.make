@@ -209,10 +209,24 @@ CMakeFiles/vga.dir/render_text.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling C source to assembly CMakeFiles/vga.dir/render_text.c.s"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/render_text.c -o CMakeFiles/vga.dir/render_text.c.s
 
+CMakeFiles/vga.dir/render_multic.c.o: CMakeFiles/vga.dir/flags.make
+CMakeFiles/vga.dir/render_multic.c.o: ../render_multic.c
+CMakeFiles/vga.dir/render_multic.c.o: CMakeFiles/vga.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building C object CMakeFiles/vga.dir/render_multic.c.o"
+	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/vga.dir/render_multic.c.o -MF CMakeFiles/vga.dir/render_multic.c.o.d -o CMakeFiles/vga.dir/render_multic.c.o -c /mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/render_multic.c
+
+CMakeFiles/vga.dir/render_multic.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing C source to CMakeFiles/vga.dir/render_multic.c.i"
+	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/render_multic.c > CMakeFiles/vga.dir/render_multic.c.i
+
+CMakeFiles/vga.dir/render_multic.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling C source to assembly CMakeFiles/vga.dir/render_multic.c.s"
+	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/render_multic.c -o CMakeFiles/vga.dir/render_multic.c.s
+
 CMakeFiles/vga.dir/textfont/iie_us_enhanced.c.o: CMakeFiles/vga.dir/flags.make
 CMakeFiles/vga.dir/textfont/iie_us_enhanced.c.o: ../textfont/iie_us_enhanced.c
 CMakeFiles/vga.dir/textfont/iie_us_enhanced.c.o: CMakeFiles/vga.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building C object CMakeFiles/vga.dir/textfont/iie_us_enhanced.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building C object CMakeFiles/vga.dir/textfont/iie_us_enhanced.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/vga.dir/textfont/iie_us_enhanced.c.o -MF CMakeFiles/vga.dir/textfont/iie_us_enhanced.c.o.d -o CMakeFiles/vga.dir/textfont/iie_us_enhanced.c.o -c /mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/textfont/iie_us_enhanced.c
 
 CMakeFiles/vga.dir/textfont/iie_us_enhanced.c.i: cmake_force
@@ -226,7 +240,7 @@ CMakeFiles/vga.dir/textfont/iie_us_enhanced.c.s: cmake_force
 CMakeFiles/vga.dir/textfont/textfont.c.o: CMakeFiles/vga.dir/flags.make
 CMakeFiles/vga.dir/textfont/textfont.c.o: ../textfont/textfont.c
 CMakeFiles/vga.dir/textfont/textfont.c.o: CMakeFiles/vga.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building C object CMakeFiles/vga.dir/textfont/textfont.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Building C object CMakeFiles/vga.dir/textfont/textfont.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/vga.dir/textfont/textfont.c.o -MF CMakeFiles/vga.dir/textfont/textfont.c.o.d -o CMakeFiles/vga.dir/textfont/textfont.c.o -c /mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/textfont/textfont.c
 
 CMakeFiles/vga.dir/textfont/textfont.c.i: cmake_force
@@ -240,7 +254,7 @@ CMakeFiles/vga.dir/textfont/textfont.c.s: cmake_force
 CMakeFiles/vga.dir/vga.c.o: CMakeFiles/vga.dir/flags.make
 CMakeFiles/vga.dir/vga.c.o: ../vga.c
 CMakeFiles/vga.dir/vga.c.o: CMakeFiles/vga.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Building C object CMakeFiles/vga.dir/vga.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Building C object CMakeFiles/vga.dir/vga.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/vga.dir/vga.c.o -MF CMakeFiles/vga.dir/vga.c.o.d -o CMakeFiles/vga.dir/vga.c.o -c /mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/vga.c
 
 CMakeFiles/vga.dir/vga.c.i: cmake_force
@@ -254,7 +268,7 @@ CMakeFiles/vga.dir/vga.c.s: cmake_force
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_multicore/multicore.c.o: CMakeFiles/vga.dir/flags.make
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_multicore/multicore.c.o: /home/dwerner/pico-sdk/src/rp2_common/pico_multicore/multicore.c
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_multicore/multicore.c.o: CMakeFiles/vga.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_multicore/multicore.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_multicore/multicore.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_multicore/multicore.c.o -MF CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_multicore/multicore.c.o.d -o CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_multicore/multicore.c.o -c /home/dwerner/pico-sdk/src/rp2_common/pico_multicore/multicore.c
 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_multicore/multicore.c.i: cmake_force
@@ -268,7 +282,7 @@ CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_multicore/multicore
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_sync/sem.c.o: CMakeFiles/vga.dir/flags.make
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_sync/sem.c.o: /home/dwerner/pico-sdk/src/common/pico_sync/sem.c
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_sync/sem.c.o: CMakeFiles/vga.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_sync/sem.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_sync/sem.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_sync/sem.c.o -MF CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_sync/sem.c.o.d -o CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_sync/sem.c.o -c /home/dwerner/pico-sdk/src/common/pico_sync/sem.c
 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_sync/sem.c.i: cmake_force
@@ -282,7 +296,7 @@ CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_sync/sem.c.s: cmake_for
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_sync/lock_core.c.o: CMakeFiles/vga.dir/flags.make
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_sync/lock_core.c.o: /home/dwerner/pico-sdk/src/common/pico_sync/lock_core.c
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_sync/lock_core.c.o: CMakeFiles/vga.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_sync/lock_core.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_sync/lock_core.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_sync/lock_core.c.o -MF CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_sync/lock_core.c.o.d -o CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_sync/lock_core.c.o -c /home/dwerner/pico-sdk/src/common/pico_sync/lock_core.c
 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_sync/lock_core.c.i: cmake_force
@@ -296,7 +310,7 @@ CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_sync/lock_core.c.s: cma
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_sync/mutex.c.o: CMakeFiles/vga.dir/flags.make
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_sync/mutex.c.o: /home/dwerner/pico-sdk/src/common/pico_sync/mutex.c
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_sync/mutex.c.o: CMakeFiles/vga.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_sync/mutex.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_18) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_sync/mutex.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_sync/mutex.c.o -MF CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_sync/mutex.c.o.d -o CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_sync/mutex.c.o -c /home/dwerner/pico-sdk/src/common/pico_sync/mutex.c
 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_sync/mutex.c.i: cmake_force
@@ -310,7 +324,7 @@ CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_sync/mutex.c.s: cmake_f
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_sync/critical_section.c.o: CMakeFiles/vga.dir/flags.make
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_sync/critical_section.c.o: /home/dwerner/pico-sdk/src/common/pico_sync/critical_section.c
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_sync/critical_section.c.o: CMakeFiles/vga.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_18) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_sync/critical_section.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_19) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_sync/critical_section.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_sync/critical_section.c.o -MF CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_sync/critical_section.c.o.d -o CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_sync/critical_section.c.o -c /home/dwerner/pico-sdk/src/common/pico_sync/critical_section.c
 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_sync/critical_section.c.i: cmake_force
@@ -324,7 +338,7 @@ CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_sync/critical_section.c
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_time/time.c.o: CMakeFiles/vga.dir/flags.make
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_time/time.c.o: /home/dwerner/pico-sdk/src/common/pico_time/time.c
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_time/time.c.o: CMakeFiles/vga.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_19) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_time/time.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_20) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_time/time.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_time/time.c.o -MF CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_time/time.c.o.d -o CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_time/time.c.o -c /home/dwerner/pico-sdk/src/common/pico_time/time.c
 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_time/time.c.i: cmake_force
@@ -338,7 +352,7 @@ CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_time/time.c.s: cmake_fo
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_time/timeout_helper.c.o: CMakeFiles/vga.dir/flags.make
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_time/timeout_helper.c.o: /home/dwerner/pico-sdk/src/common/pico_time/timeout_helper.c
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_time/timeout_helper.c.o: CMakeFiles/vga.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_20) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_time/timeout_helper.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_21) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_time/timeout_helper.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_time/timeout_helper.c.o -MF CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_time/timeout_helper.c.o.d -o CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_time/timeout_helper.c.o -c /home/dwerner/pico-sdk/src/common/pico_time/timeout_helper.c
 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_time/timeout_helper.c.i: cmake_force
@@ -352,7 +366,7 @@ CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_time/timeout_helper.c.s
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_timer/timer.c.o: CMakeFiles/vga.dir/flags.make
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_timer/timer.c.o: /home/dwerner/pico-sdk/src/rp2_common/hardware_timer/timer.c
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_timer/timer.c.o: CMakeFiles/vga.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_21) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_timer/timer.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_22) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_timer/timer.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_timer/timer.c.o -MF CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_timer/timer.c.o.d -o CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_timer/timer.c.o -c /home/dwerner/pico-sdk/src/rp2_common/hardware_timer/timer.c
 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_timer/timer.c.i: cmake_force
@@ -366,7 +380,7 @@ CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_timer/timer.c.s
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2040/pico_platform/platform.c.o: CMakeFiles/vga.dir/flags.make
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2040/pico_platform/platform.c.o: /home/dwerner/pico-sdk/src/rp2040/pico_platform/platform.c
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2040/pico_platform/platform.c.o: CMakeFiles/vga.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_22) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2040/pico_platform/platform.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_23) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2040/pico_platform/platform.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2040/pico_platform/platform.c.o -MF CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2040/pico_platform/platform.c.o.d -o CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2040/pico_platform/platform.c.o -c /home/dwerner/pico-sdk/src/rp2040/pico_platform/platform.c
 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2040/pico_platform/platform.c.i: cmake_force
@@ -380,7 +394,7 @@ CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2040/pico_platform/platform.c.s: 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.o: CMakeFiles/vga.dir/flags.make
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.o: /home/dwerner/pico-sdk/src/rp2_common/pico_platform_panic/panic.c
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.o: CMakeFiles/vga.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_23) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_24) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.o -MF CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.o.d -o CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.o -c /home/dwerner/pico-sdk/src/rp2_common/pico_platform_panic/panic.c
 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.i: cmake_force
@@ -394,7 +408,7 @@ CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_platform_panic/pani
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/hardware_claim/claim.c.o: CMakeFiles/vga.dir/flags.make
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/hardware_claim/claim.c.o: /home/dwerner/pico-sdk/src/common/hardware_claim/claim.c
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/hardware_claim/claim.c.o: CMakeFiles/vga.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_24) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/hardware_claim/claim.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_25) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/hardware_claim/claim.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/hardware_claim/claim.c.o -MF CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/hardware_claim/claim.c.o.d -o CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/hardware_claim/claim.c.o -c /home/dwerner/pico-sdk/src/common/hardware_claim/claim.c
 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/hardware_claim/claim.c.i: cmake_force
@@ -408,7 +422,7 @@ CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/hardware_claim/claim.c.s: cm
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_sync/sync.c.o: CMakeFiles/vga.dir/flags.make
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_sync/sync.c.o: /home/dwerner/pico-sdk/src/rp2_common/hardware_sync/sync.c
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_sync/sync.c.o: CMakeFiles/vga.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_25) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_sync/sync.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_26) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_sync/sync.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_sync/sync.c.o -MF CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_sync/sync.c.o.d -o CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_sync/sync.c.o -c /home/dwerner/pico-sdk/src/rp2_common/hardware_sync/sync.c
 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_sync/sync.c.i: cmake_force
@@ -422,7 +436,7 @@ CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_sync/sync.c.s: 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.o: CMakeFiles/vga.dir/flags.make
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.o: /home/dwerner/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.o: CMakeFiles/vga.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_26) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_27) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.o -MF CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.o.d -o CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.o -c /home/dwerner/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c
 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.i: cmake_force
@@ -436,7 +450,7 @@ CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_sync_spin_lock/
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_irq/irq.c.o: CMakeFiles/vga.dir/flags.make
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_irq/irq.c.o: /home/dwerner/pico-sdk/src/rp2_common/hardware_irq/irq.c
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_irq/irq.c.o: CMakeFiles/vga.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_27) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_irq/irq.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_28) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_irq/irq.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_irq/irq.c.o -MF CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_irq/irq.c.o.d -o CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_irq/irq.c.o -c /home/dwerner/pico-sdk/src/rp2_common/hardware_irq/irq.c
 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_irq/irq.c.i: cmake_force
@@ -449,7 +463,7 @@ CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_irq/irq.c.s: cm
 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_irq/irq_handler_chain.S.o: CMakeFiles/vga.dir/flags.make
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_irq/irq_handler_chain.S.o: /home/dwerner/pico-sdk/src/rp2_common/hardware_irq/irq_handler_chain.S
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_28) "Building ASM object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_irq/irq_handler_chain.S.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_29) "Building ASM object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_irq/irq_handler_chain.S.o"
 	/usr/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -o CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_irq/irq_handler_chain.S.o   -c /home/dwerner/pico-sdk/src/rp2_common/hardware_irq/irq_handler_chain.S
 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_irq/irq_handler_chain.S.i: cmake_force
@@ -463,7 +477,7 @@ CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_irq/irq_handler
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_util/datetime.c.o: CMakeFiles/vga.dir/flags.make
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_util/datetime.c.o: /home/dwerner/pico-sdk/src/common/pico_util/datetime.c
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_util/datetime.c.o: CMakeFiles/vga.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_29) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_util/datetime.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_30) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_util/datetime.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_util/datetime.c.o -MF CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_util/datetime.c.o.d -o CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_util/datetime.c.o -c /home/dwerner/pico-sdk/src/common/pico_util/datetime.c
 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_util/datetime.c.i: cmake_force
@@ -477,7 +491,7 @@ CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_util/datetime.c.s: cmak
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_util/pheap.c.o: CMakeFiles/vga.dir/flags.make
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_util/pheap.c.o: /home/dwerner/pico-sdk/src/common/pico_util/pheap.c
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_util/pheap.c.o: CMakeFiles/vga.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_30) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_util/pheap.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_31) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_util/pheap.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_util/pheap.c.o -MF CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_util/pheap.c.o.d -o CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_util/pheap.c.o -c /home/dwerner/pico-sdk/src/common/pico_util/pheap.c
 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_util/pheap.c.i: cmake_force
@@ -491,7 +505,7 @@ CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_util/pheap.c.s: cmake_f
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_util/queue.c.o: CMakeFiles/vga.dir/flags.make
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_util/queue.c.o: /home/dwerner/pico-sdk/src/common/pico_util/queue.c
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_util/queue.c.o: CMakeFiles/vga.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_31) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_util/queue.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_32) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_util/queue.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_util/queue.c.o -MF CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_util/queue.c.o.d -o CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_util/queue.c.o -c /home/dwerner/pico-sdk/src/common/pico_util/queue.c
 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_util/queue.c.i: cmake_force
@@ -505,7 +519,7 @@ CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/common/pico_util/queue.c.s: cmake_f
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.o: CMakeFiles/vga.dir/flags.make
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.o: /home/dwerner/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.o: CMakeFiles/vga.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_32) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_33) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.o -MF CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.o.d -o CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.o -c /home/dwerner/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c
 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.i: cmake_force
@@ -519,7 +533,7 @@ CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.s: 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.o: CMakeFiles/vga.dir/flags.make
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.o: /home/dwerner/pico-sdk/src/rp2_common/hardware_gpio/gpio.c
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.o: CMakeFiles/vga.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_33) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_34) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.o -MF CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.o.d -o CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.o -c /home/dwerner/pico-sdk/src/rp2_common/hardware_gpio/gpio.c
 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.i: cmake_force
@@ -533,7 +547,7 @@ CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.s: 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_uart/uart.c.o: CMakeFiles/vga.dir/flags.make
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_uart/uart.c.o: /home/dwerner/pico-sdk/src/rp2_common/hardware_uart/uart.c
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_uart/uart.c.o: CMakeFiles/vga.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_34) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_uart/uart.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_35) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_uart/uart.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_uart/uart.c.o -MF CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_uart/uart.c.o.d -o CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_uart/uart.c.o -c /home/dwerner/pico-sdk/src/rp2_common/hardware_uart/uart.c
 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_uart/uart.c.i: cmake_force
@@ -547,7 +561,7 @@ CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_uart/uart.c.s: 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.o: CMakeFiles/vga.dir/flags.make
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.o: /home/dwerner/pico-sdk/src/rp2_common/hardware_clocks/clocks.c
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.o: CMakeFiles/vga.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_35) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_36) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.o -MF CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.o.d -o CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.o -c /home/dwerner/pico-sdk/src/rp2_common/hardware_clocks/clocks.c
 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.i: cmake_force
@@ -561,7 +575,7 @@ CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_clocks/clocks.c
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_pll/pll.c.o: CMakeFiles/vga.dir/flags.make
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_pll/pll.c.o: /home/dwerner/pico-sdk/src/rp2_common/hardware_pll/pll.c
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_pll/pll.c.o: CMakeFiles/vga.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_36) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_pll/pll.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_37) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_pll/pll.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_pll/pll.c.o -MF CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_pll/pll.c.o.d -o CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_pll/pll.c.o -c /home/dwerner/pico-sdk/src/rp2_common/hardware_pll/pll.c
 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_pll/pll.c.i: cmake_force
@@ -575,7 +589,7 @@ CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_pll/pll.c.s: cm
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_vreg/vreg.c.o: CMakeFiles/vga.dir/flags.make
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_vreg/vreg.c.o: /home/dwerner/pico-sdk/src/rp2_common/hardware_vreg/vreg.c
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_vreg/vreg.c.o: CMakeFiles/vga.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_37) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_vreg/vreg.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_38) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_vreg/vreg.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_vreg/vreg.c.o -MF CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_vreg/vreg.c.o.d -o CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_vreg/vreg.c.o -c /home/dwerner/pico-sdk/src/rp2_common/hardware_vreg/vreg.c
 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_vreg/vreg.c.i: cmake_force
@@ -589,7 +603,7 @@ CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_vreg/vreg.c.s: 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.c.o: CMakeFiles/vga.dir/flags.make
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.c.o: /home/dwerner/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.c
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.c.o: CMakeFiles/vga.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_38) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_39) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.c.o -MF CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.c.o.d -o CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.c.o -c /home/dwerner/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.c
 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.c.i: cmake_force
@@ -603,7 +617,7 @@ CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_watchdog/watchd
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.o: CMakeFiles/vga.dir/flags.make
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.o: /home/dwerner/pico-sdk/src/rp2_common/hardware_ticks/ticks.c
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.o: CMakeFiles/vga.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_39) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_40) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.o -MF CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.o.d -o CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.o -c /home/dwerner/pico-sdk/src/rp2_common/hardware_ticks/ticks.c
 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.i: cmake_force
@@ -617,7 +631,7 @@ CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.s
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.o: CMakeFiles/vga.dir/flags.make
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.o: /home/dwerner/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.o: CMakeFiles/vga.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_40) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_41) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.o -MF CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.o.d -o CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.o -c /home/dwerner/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c
 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.i: cmake_force
@@ -631,7 +645,7 @@ CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.s
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.o: CMakeFiles/vga.dir/flags.make
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.o: /home/dwerner/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.o: CMakeFiles/vga.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_41) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_42) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.o -MF CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.o.d -o CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.o -c /home/dwerner/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c
 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.i: cmake_force
@@ -645,7 +659,7 @@ CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_bootrom/bootrom_loc
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.o: CMakeFiles/vga.dir/flags.make
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.o: /home/dwerner/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.o: CMakeFiles/vga.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_42) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_43) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.o -MF CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.o.d -o CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.o -c /home/dwerner/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c
 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.i: cmake_force
@@ -659,7 +673,7 @@ CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_boot_lock/boot_
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_flash/flash.c.o: CMakeFiles/vga.dir/flags.make
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_flash/flash.c.o: /home/dwerner/pico-sdk/src/rp2_common/pico_flash/flash.c
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_flash/flash.c.o: CMakeFiles/vga.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_43) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_flash/flash.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_44) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_flash/flash.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_flash/flash.c.o -MF CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_flash/flash.c.o.d -o CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_flash/flash.c.o -c /home/dwerner/pico-sdk/src/rp2_common/pico_flash/flash.c
 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_flash/flash.c.i: cmake_force
@@ -673,7 +687,7 @@ CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_flash/flash.c.s: cm
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.o: CMakeFiles/vga.dir/flags.make
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.o: /home/dwerner/pico-sdk/src/rp2_common/hardware_xosc/xosc.c
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.o: CMakeFiles/vga.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_44) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_45) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.o -MF CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.o.d -o CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.o -c /home/dwerner/pico-sdk/src/rp2_common/hardware_xosc/xosc.c
 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.i: cmake_force
@@ -686,7 +700,7 @@ CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.s: 
 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_divider/divider.S.o: CMakeFiles/vga.dir/flags.make
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_divider/divider.S.o: /home/dwerner/pico-sdk/src/rp2_common/hardware_divider/divider.S
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_45) "Building ASM object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_divider/divider.S.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_46) "Building ASM object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_divider/divider.S.o"
 	/usr/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -o CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_divider/divider.S.o   -c /home/dwerner/pico-sdk/src/rp2_common/hardware_divider/divider.S
 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_divider/divider.S.i: cmake_force
@@ -700,7 +714,7 @@ CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_divider/divider
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_runtime/runtime.c.o: CMakeFiles/vga.dir/flags.make
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_runtime/runtime.c.o: /home/dwerner/pico-sdk/src/rp2_common/pico_runtime/runtime.c
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_runtime/runtime.c.o: CMakeFiles/vga.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_46) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_runtime/runtime.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_47) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_runtime/runtime.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_runtime/runtime.c.o -MF CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_runtime/runtime.c.o.d -o CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_runtime/runtime.c.o -c /home/dwerner/pico-sdk/src/rp2_common/pico_runtime/runtime.c
 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_runtime/runtime.c.i: cmake_force
@@ -714,7 +728,7 @@ CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_runtime/runtime.c.s
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o: CMakeFiles/vga.dir/flags.make
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o: /home/dwerner/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o: CMakeFiles/vga.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_47) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_48) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o -MF CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o.d -o CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o -c /home/dwerner/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c
 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.i: cmake_force
@@ -728,7 +742,7 @@ CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_runtime_init/runtim
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.o: CMakeFiles/vga.dir/flags.make
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.o: /home/dwerner/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.o: CMakeFiles/vga.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_48) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_49) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.o -MF CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.o.d -o CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.o -c /home/dwerner/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c
 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.i: cmake_force
@@ -742,7 +756,7 @@ CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_runtime_init/runtim
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.c.o: CMakeFiles/vga.dir/flags.make
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.c.o: /home/dwerner/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.c
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.c.o: CMakeFiles/vga.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_49) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_50) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.c.o -MF CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.c.o.d -o CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.c.o -c /home/dwerner/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.c
 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.c.i: cmake_force
@@ -755,7 +769,7 @@ CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_runtime_init/runtim
 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_bit_ops/bit_ops_aeabi.S.o: CMakeFiles/vga.dir/flags.make
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_bit_ops/bit_ops_aeabi.S.o: /home/dwerner/pico-sdk/src/rp2_common/pico_bit_ops/bit_ops_aeabi.S
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_50) "Building ASM object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_bit_ops/bit_ops_aeabi.S.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_51) "Building ASM object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_bit_ops/bit_ops_aeabi.S.o"
 	/usr/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -o CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_bit_ops/bit_ops_aeabi.S.o   -c /home/dwerner/pico-sdk/src/rp2_common/pico_bit_ops/bit_ops_aeabi.S
 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_bit_ops/bit_ops_aeabi.S.i: cmake_force
@@ -768,7 +782,7 @@ CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_bit_ops/bit_ops_aea
 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_divider/divider_hardware.S.o: CMakeFiles/vga.dir/flags.make
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_divider/divider_hardware.S.o: /home/dwerner/pico-sdk/src/rp2_common/pico_divider/divider_hardware.S
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_51) "Building ASM object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_divider/divider_hardware.S.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_52) "Building ASM object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_divider/divider_hardware.S.o"
 	/usr/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -o CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_divider/divider_hardware.S.o   -c /home/dwerner/pico-sdk/src/rp2_common/pico_divider/divider_hardware.S
 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_divider/divider_hardware.S.i: cmake_force
@@ -781,7 +795,7 @@ CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_divider/divider_har
 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.S.o: CMakeFiles/vga.dir/flags.make
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.S.o: /home/dwerner/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.S
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_52) "Building ASM object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.S.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_53) "Building ASM object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.S.o"
 	/usr/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -o CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.S.o   -c /home/dwerner/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.S
 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.S.i: cmake_force
@@ -795,7 +809,7 @@ CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_double/double_aeabi
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.o: CMakeFiles/vga.dir/flags.make
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.o: /home/dwerner/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.o: CMakeFiles/vga.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_53) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_54) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.o -MF CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.o.d -o CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.o -c /home/dwerner/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c
 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.i: cmake_force
@@ -809,7 +823,7 @@ CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_double/double_init_
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_double/double_math.c.o: CMakeFiles/vga.dir/flags.make
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_double/double_math.c.o: /home/dwerner/pico-sdk/src/rp2_common/pico_double/double_math.c
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_double/double_math.c.o: CMakeFiles/vga.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_54) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_double/double_math.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_55) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_double/double_math.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_double/double_math.c.o -MF CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_double/double_math.c.o.d -o CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_double/double_math.c.o -c /home/dwerner/pico-sdk/src/rp2_common/pico_double/double_math.c
 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_double/double_math.c.i: cmake_force
@@ -822,7 +836,7 @@ CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_double/double_math.
 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.S.o: CMakeFiles/vga.dir/flags.make
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.S.o: /home/dwerner/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.S
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_55) "Building ASM object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.S.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_56) "Building ASM object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.S.o"
 	/usr/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -o CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.S.o   -c /home/dwerner/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.S
 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.S.i: cmake_force
@@ -835,7 +849,7 @@ CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_double/double_v1_ro
 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_int64_ops/pico_int64_ops_aeabi.S.o: CMakeFiles/vga.dir/flags.make
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_int64_ops/pico_int64_ops_aeabi.S.o: /home/dwerner/pico-sdk/src/rp2_common/pico_int64_ops/pico_int64_ops_aeabi.S
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_56) "Building ASM object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_int64_ops/pico_int64_ops_aeabi.S.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_57) "Building ASM object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_int64_ops/pico_int64_ops_aeabi.S.o"
 	/usr/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -o CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_int64_ops/pico_int64_ops_aeabi.S.o   -c /home/dwerner/pico-sdk/src/rp2_common/pico_int64_ops/pico_int64_ops_aeabi.S
 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_int64_ops/pico_int64_ops_aeabi.S.i: cmake_force
@@ -848,7 +862,7 @@ CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_int64_ops/pico_int6
 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.S.o: CMakeFiles/vga.dir/flags.make
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.S.o: /home/dwerner/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.S
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_57) "Building ASM object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.S.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_58) "Building ASM object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.S.o"
 	/usr/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -o CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.S.o   -c /home/dwerner/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.S
 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.S.i: cmake_force
@@ -862,7 +876,7 @@ CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_float/float_aeabi_r
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.o: CMakeFiles/vga.dir/flags.make
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.o: /home/dwerner/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.o: CMakeFiles/vga.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_58) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_59) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.o -MF CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.o.d -o CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.o -c /home/dwerner/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c
 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.i: cmake_force
@@ -876,7 +890,7 @@ CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_float/float_init_ro
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_float/float_math.c.o: CMakeFiles/vga.dir/flags.make
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_float/float_math.c.o: /home/dwerner/pico-sdk/src/rp2_common/pico_float/float_math.c
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_float/float_math.c.o: CMakeFiles/vga.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_59) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_float/float_math.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_60) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_float/float_math.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_float/float_math.c.o -MF CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_float/float_math.c.o.d -o CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_float/float_math.c.o -c /home/dwerner/pico-sdk/src/rp2_common/pico_float/float_math.c
 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_float/float_math.c.i: cmake_force
@@ -889,7 +903,7 @@ CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_float/float_math.c.
 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040.S.o: CMakeFiles/vga.dir/flags.make
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040.S.o: /home/dwerner/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040.S
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_60) "Building ASM object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040.S.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_61) "Building ASM object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040.S.o"
 	/usr/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -o CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040.S.o   -c /home/dwerner/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040.S
 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040.S.i: cmake_force
@@ -903,7 +917,7 @@ CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_float/float_v1_rom_
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_malloc/malloc.c.o: CMakeFiles/vga.dir/flags.make
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_malloc/malloc.c.o: /home/dwerner/pico-sdk/src/rp2_common/pico_malloc/malloc.c
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_malloc/malloc.c.o: CMakeFiles/vga.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_61) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_malloc/malloc.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_62) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_malloc/malloc.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_malloc/malloc.c.o -MF CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_malloc/malloc.c.o.d -o CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_malloc/malloc.c.o -c /home/dwerner/pico-sdk/src/rp2_common/pico_malloc/malloc.c
 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_malloc/malloc.c.i: cmake_force
@@ -916,7 +930,7 @@ CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_malloc/malloc.c.s: 
 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.S.o: CMakeFiles/vga.dir/flags.make
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.S.o: /home/dwerner/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.S
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_62) "Building ASM object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.S.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_63) "Building ASM object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.S.o"
 	/usr/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -o CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.S.o   -c /home/dwerner/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.S
 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.S.i: cmake_force
@@ -930,7 +944,7 @@ CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aea
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_atomic/atomic.c.o: CMakeFiles/vga.dir/flags.make
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_atomic/atomic.c.o: /home/dwerner/pico-sdk/src/rp2_common/pico_atomic/atomic.c
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_atomic/atomic.c.o: CMakeFiles/vga.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_63) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_atomic/atomic.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_64) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_atomic/atomic.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_atomic/atomic.c.o -MF CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_atomic/atomic.c.o.d -o CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_atomic/atomic.c.o -c /home/dwerner/pico-sdk/src/rp2_common/pico_atomic/atomic.c
 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_atomic/atomic.c.i: cmake_force
@@ -944,7 +958,7 @@ CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_atomic/atomic.c.s: 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.o: CMakeFiles/vga.dir/flags.make
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.o: /home/dwerner/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.o: CMakeFiles/vga.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_64) "Building CXX object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_65) "Building CXX object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.o"
 	/usr/bin/arm-none-eabi-g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.o -MF CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.o.d -o CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.o -c /home/dwerner/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp
 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.i: cmake_force
@@ -958,7 +972,7 @@ CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_cxx_options/new_del
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o: CMakeFiles/vga.dir/flags.make
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o: /home/dwerner/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o: CMakeFiles/vga.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_65) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_66) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o -MF CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o.d -o CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o -c /home/dwerner/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c
 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.i: cmake_force
@@ -972,7 +986,7 @@ CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_standard_binary_inf
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_printf/printf.c.o: CMakeFiles/vga.dir/flags.make
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_printf/printf.c.o: /home/dwerner/pico-sdk/src/rp2_common/pico_printf/printf.c
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_printf/printf.c.o: CMakeFiles/vga.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_66) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_printf/printf.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_67) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_printf/printf.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_printf/printf.c.o -MF CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_printf/printf.c.o.d -o CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_printf/printf.c.o -c /home/dwerner/pico-sdk/src/rp2_common/pico_printf/printf.c
 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_printf/printf.c.i: cmake_force
@@ -985,7 +999,7 @@ CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_printf/printf.c.s: 
 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_crt0/crt0.S.o: CMakeFiles/vga.dir/flags.make
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_crt0/crt0.S.o: /home/dwerner/pico-sdk/src/rp2_common/pico_crt0/crt0.S
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_67) "Building ASM object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_crt0/crt0.S.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_68) "Building ASM object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_crt0/crt0.S.o"
 	/usr/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -o CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_crt0/crt0.S.o   -c /home/dwerner/pico-sdk/src/rp2_common/pico_crt0/crt0.S
 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_crt0/crt0.S.i: cmake_force
@@ -999,7 +1013,7 @@ CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_crt0/crt0.S.s: cmak
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.o: CMakeFiles/vga.dir/flags.make
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.o: /home/dwerner/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.o: CMakeFiles/vga.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_68) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_69) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.o -MF CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.o.d -o CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.o -c /home/dwerner/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c
 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.i: cmake_force
@@ -1013,7 +1027,7 @@ CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_clib_interface/newl
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o: CMakeFiles/vga.dir/flags.make
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o: /home/dwerner/pico-sdk/src/rp2_common/pico_stdio/stdio.c
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o: CMakeFiles/vga.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_69) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_70) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o -MF CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o.d -o CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o -c /home/dwerner/pico-sdk/src/rp2_common/pico_stdio/stdio.c
 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_stdio/stdio.c.i: cmake_force
@@ -1027,7 +1041,7 @@ CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_stdio/stdio.c.s: cm
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.o: CMakeFiles/vga.dir/flags.make
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.o: /home/dwerner/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.o: CMakeFiles/vga.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_70) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_71) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.o -MF CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.o.d -o CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.o -c /home/dwerner/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c
 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.i: cmake_force
@@ -1041,7 +1055,7 @@ CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_ua
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_dma/dma.c.o: CMakeFiles/vga.dir/flags.make
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_dma/dma.c.o: /home/dwerner/pico-sdk/src/rp2_common/hardware_dma/dma.c
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_dma/dma.c.o: CMakeFiles/vga.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_71) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_dma/dma.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_72) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_dma/dma.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_dma/dma.c.o -MF CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_dma/dma.c.o.d -o CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_dma/dma.c.o -c /home/dwerner/pico-sdk/src/rp2_common/hardware_dma/dma.c
 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_dma/dma.c.i: cmake_force
@@ -1055,7 +1069,7 @@ CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_dma/dma.c.s: cm
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_flash/flash.c.o: CMakeFiles/vga.dir/flags.make
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_flash/flash.c.o: /home/dwerner/pico-sdk/src/rp2_common/hardware_flash/flash.c
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_flash/flash.c.o: CMakeFiles/vga.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_72) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_flash/flash.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_73) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_flash/flash.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_flash/flash.c.o -MF CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_flash/flash.c.o.d -o CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_flash/flash.c.o -c /home/dwerner/pico-sdk/src/rp2_common/hardware_flash/flash.c
 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_flash/flash.c.i: cmake_force
@@ -1069,7 +1083,7 @@ CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_flash/flash.c.s
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.c.o: CMakeFiles/vga.dir/flags.make
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.c.o: /home/dwerner/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.c
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.c.o: CMakeFiles/vga.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_73) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_74) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.c.o -MF CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.c.o.d -o CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.c.o -c /home/dwerner/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.c
 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.c.i: cmake_force
@@ -1083,7 +1097,7 @@ CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_xip_cache/xip_c
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_pio/pio.c.o: CMakeFiles/vga.dir/flags.make
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_pio/pio.c.o: /home/dwerner/pico-sdk/src/rp2_common/hardware_pio/pio.c
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_pio/pio.c.o: CMakeFiles/vga.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_74) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_pio/pio.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_75) "Building C object CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_pio/pio.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_pio/pio.c.o -MF CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_pio/pio.c.o.d -o CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_pio/pio.c.o -c /home/dwerner/pico-sdk/src/rp2_common/hardware_pio/pio.c
 
 CMakeFiles/vga.dir/home/dwerner/pico-sdk/src/rp2_common/hardware_pio/pio.c.i: cmake_force
@@ -1106,6 +1120,7 @@ vga_OBJECTS = \
 "CMakeFiles/vga.dir/render_hires.c.o" \
 "CMakeFiles/vga.dir/render_lores.c.o" \
 "CMakeFiles/vga.dir/render_text.c.o" \
+"CMakeFiles/vga.dir/render_multic.c.o" \
 "CMakeFiles/vga.dir/textfont/iie_us_enhanced.c.o" \
 "CMakeFiles/vga.dir/textfont/textfont.c.o" \
 "CMakeFiles/vga.dir/vga.c.o" \
@@ -1184,6 +1199,7 @@ vga.elf: CMakeFiles/vga.dir/render.c.o
 vga.elf: CMakeFiles/vga.dir/render_hires.c.o
 vga.elf: CMakeFiles/vga.dir/render_lores.c.o
 vga.elf: CMakeFiles/vga.dir/render_text.c.o
+vga.elf: CMakeFiles/vga.dir/render_multic.c.o
 vga.elf: CMakeFiles/vga.dir/textfont/iie_us_enhanced.c.o
 vga.elf: CMakeFiles/vga.dir/textfont/textfont.c.o
 vga.elf: CMakeFiles/vga.dir/vga.c.o
@@ -1252,7 +1268,7 @@ vga.elf: CMakeFiles/vga.dir/build.make
 vga.elf: pico-sdk/src/rp2040/boot_stage2/CMakeFiles/bs2_default_library.dir/bs2_default_padded_checksummed.S.o
 vga.elf: ../memmap_copy_to_ram_custom.ld
 vga.elf: CMakeFiles/vga.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_75) "Linking CXX executable vga.elf"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_76) "Linking CXX executable vga.elf"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/vga.dir/link.txt --verbose=$(VERBOSE)
 	/usr/bin/arm-none-eabi-objdump -h /mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/vga.elf > vga.dis
 	/usr/bin/arm-none-eabi-objdump -d /mnt/fileserver/Vintage/Projects/ISA_IO/VIDEO/pico/build/vga.elf >> vga.dis

@@ -32,6 +32,7 @@ target_sources(vga PUBLIC
     render_hires.c
     render_lores.c
     render_text.c
+    render_multic.c
     ${TEXTFONT_SRC_FILES}
     vga.c
 )

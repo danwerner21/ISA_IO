@@ -128,6 +128,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/vga.dir/render_hires.c.o.d"
   "CMakeFiles/vga.dir/render_lores.c.o"
   "CMakeFiles/vga.dir/render_lores.c.o.d"
+  "CMakeFiles/vga.dir/render_multic.c.o"
+  "CMakeFiles/vga.dir/render_multic.c.o.d"
   "CMakeFiles/vga.dir/render_text.c.o"
   "CMakeFiles/vga.dir/render_text.c.o.d"
   "CMakeFiles/vga.dir/textfont/iie_us_enhanced.c.o"
